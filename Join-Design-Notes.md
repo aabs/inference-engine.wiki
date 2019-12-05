@@ -16,6 +16,7 @@
 # RESOURCES
 
 - [Demystifying Join Algorithms](http://blog.felipe.rs/2019/01/29/demystifying-join-algorithms/)
+- [A Worst-Case Optimal Join Algorithm for SPARQL](http://aidanhogan.com/docs/SPARQL_worst_case_optimal.pdf)
 
 # SCRATCH NOTES
 

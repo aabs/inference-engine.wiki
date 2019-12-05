@@ -13,6 +13,10 @@
 # TESTS
 # TASKS
 
+# RESOURCES
+
+- [Demystifying Join Algorithms](http://blog.felipe.rs/2019/01/29/demystifying-join-algorithms/)
+
 # SCRATCH NOTES
 
 Imagine a BGP like this:

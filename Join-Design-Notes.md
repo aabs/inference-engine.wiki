@@ -32,3 +32,7 @@ Where we want to be able to infer:
 ```
 ?inst rdf:type ?dom .
 ```
+
+The individual patterns consist of variables, blank nodes and constant URIs.  The constants define a filter operation on the triple store. Blank nodes indicate an element should not be filtered on, but also indicates a join point between BGP elements. They should not be 'captured' in the projection, but should be used for joining.
+
+Capturing happens in order of occurrence, and goes into a 'scope' that somehow coordinates the matches during the join process.
